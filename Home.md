@@ -86,7 +86,7 @@ For completeness, these are the additional parameters introduced in ChiaSig(Scal
 
 Parameters | Description
 --- | ---
--t <int>,  --thread <int> | Number of threads (default is 1)
--N <int>,  --Quantiles <int> | (accepted multiple times)<br>Specify (multiple) number of quantiles to use for estimating the expected number of interactions given the genomic distance. (See -n option.) This output a tabulated list of results for comparison to select the best quantiles.
--z,  --resource | Only report essential resource metrices.<br>(To assist in resource estimation to complete the run.)
--P,  --printall | Print all interactions regardless of significance<br>(For debugging)
+-t &lt;int&gt;<br>--thread &lt;int&gt; | Number of threads (default is 1)
+-N &lt;int&gt;<br>--Quantiles &lt;int&gt; | (accepted multiple times)<br>Specify (multiple) number of quantiles to use for estimating the expected number of interactions given the genomic distance. (See -n option.) This output a tabulated list of results for comparison to select the best quantiles.
+-z<br>--resource | Only report essential resource metrices.<br>(To assist in resource estimation to complete the run.)
+-P<br>--printall | Print all interactions regardless of significance<br>(For debugging)
